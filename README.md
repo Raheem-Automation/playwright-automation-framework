@@ -25,6 +25,7 @@ test('GET Users API', async ({ request }) => {
   const body = await response.json();
   expect(body.data.length).toBeGreaterThan(0);
 });
+
 📁 utils/testData.js
 module.exports = {
   user: {
@@ -32,6 +33,7 @@ module.exports = {
     password: 'admin123'
   }
 };
+
 📁 .gitignore
 node_modules
 playwright-report
