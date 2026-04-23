@@ -14,6 +14,7 @@ playwright-automation-framework/
 │── package.json
 │── README.md
 │── .gitignore
+
 📁 tests/api.spec.js
 const { test, expect } = require('@playwright/test');
 
